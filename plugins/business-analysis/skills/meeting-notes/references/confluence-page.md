@@ -6,6 +6,10 @@ Use `YYYY-MM-DD - Meeting title from calendar`. Take the meeting date and title 
 
 Example: `2026-11-24 - Payment Export Refinement`.
 
+If distinct meetings have the same title on the same calendar date in the same Confluence space, append the meeting start time and timezone to the proposed title using `YYYY-MM-DD - Meeting title - HH:mm UTC±HH:mm`. For example, use `2026-11-24 - Payment Export Refinement - 10:00 UTC+02:00` and `2026-11-24 - Payment Export Refinement - 14:30 UTC+02:00`. Confirm the start time and timezone if missing. If the titles still collide, ask the reviewer for a short distinguishing label and include it in the proposed title.
+
+When a collision is discovered after one meeting has already been published, keep that page and its title. Apply the suffix to the new page. If the proposed title changes after review, show the updated title and obtain approval before publishing.
+
 ## Page body
 
 Build the Confluence page body from the approved meeting details, meeting files, and meeting notes only. Use business English and follow the [meeting notes instructions](zoom-meeting-notes.md#prepare-one-draft-for-the-occurrence) for each field.

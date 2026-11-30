@@ -9,7 +9,7 @@ description: 'Turn meeting transcripts or notes into accurate decisions, actions
 
 Read [operating principles](references/operating-principles.md) before executing. This skill is a starter draft, not an approved organizational policy.
 
-For requests to verify a transcript against Zoom audio and for the hourly calendar job, follow the [Zoom meeting procedure](references/zoom-meeting-notes.md), including its draft format and approved Outlook handoff. For other meetings, use the workflow below.
+For transcript correction, use [Improve Meeting Transcript](../improve-meeting-transcript/SKILL.md). For Zoom meeting notes and the hourly calendar job, follow the [Zoom meeting procedure](references/zoom-meeting-notes.md), including its draft format and approved Outlook handoff. For other meetings, use the workflow below.
 
 For a scheduled discovery run or a request to review, revise or publish a job draft, follow the [discovery and publication procedure](references/meeting-job.md). For supplied notes, start with the workflow below.
 
@@ -29,3 +29,5 @@ Transcript or notes; meeting purpose; participant names when known.
 ## Result
 
 Apply the [meeting-notes result contract](references/result-contract.md) to each draft before handing it to the reviewer.
+
+When the analyst asks to create or update a Confluence feature page, follow [Generate/Update Desired state](../generate-update-desired-state/SKILL.md) with the final reviewed notes and the audio-verified, corrected transcript for the same call.

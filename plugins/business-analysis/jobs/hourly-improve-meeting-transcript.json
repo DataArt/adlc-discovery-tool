@@ -1,0 +1,26 @@
+{
+  "id": "hourly-improve-meeting-transcript",
+  "name": "Hourly Zoom transcript improvement",
+  "skill": "improve-meeting-transcript",
+  "trigger": {
+    "type": "schedule",
+    "rrule": "FREQ=HOURLY;BYMINUTE=0",
+    "timezone": "UTC"
+  },
+  "execution": {
+    "environment": "cloud-preferred",
+    "session": "standalone",
+    "permissions": "read-only"
+  },
+  "context": {
+    "required": ["calendar", "workspace", "reviewer", "private-result-destination"]
+  },
+  "dependencies": {
+    "connectors": ["outlook-calendar", "zoom"]
+  },
+  "output": {
+    "type": "report",
+    "notify": "on-findings"
+  },
+  "prompt": "Use Improve Meeting Transcript. Check the configured Outlook calendar hourly for Zoom meetings eligible at least 15 minutes after their scheduled end, including pending occurrences. Match each exact Zoom occurrence and retrieve its recording and original transcript. Compare the transcript with the recording audio and save the corrected transcript as a private workspace artifact available to downstream skills. As soon as the artifact is verified, deliver a readiness message with its link to the designated BA/PM in the configured private result chat. Report any verification or delivery gaps. End the run at the transcript handoff."
+}

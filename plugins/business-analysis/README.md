@@ -14,6 +14,8 @@ Start [onboarding](skills/onboarding/SKILL.md) for the guided flow through conne
 
 - [Onboarding](skills/onboarding/Overview.md)
 - [Meeting notes](skills/meeting-notes/Overview.md)
+- [Improve Meeting Transcript](skills/improve-meeting-transcript/Overview.md)
+- [Generate/Update Desired state](skills/generate-update-desired-state/Overview.md)
 - [Requirements analysis](skills/requirements-analysis/Overview.md)
 - [Story generation](skills/story-generation/Overview.md)
 

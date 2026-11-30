@@ -4,7 +4,7 @@ Run this setup when a user types `Start setup`. Work through the steps in order,
 
 ## Step 1. Choose the setup scope
 
-> Let’s set up Generate Meeting Notes. Would you like to start with manual drafting from a transcript or recording, configure the full Outlook, Zoom, and Confluence workflow, or set up both?
+> Let’s set up Generate Meeting Notes. Would you like to start with manual drafting from a corrected transcript, configure the full Outlook, Zoom, and Confluence workflow, or set up both?
 
 Confirm who will review drafts and whether the shared project context applies to their meetings. Ask for missing project names, business purpose, scope or terminology. For manual drafting only, proceed directly to Step 5.
 
@@ -12,9 +12,9 @@ Confirm who will review drafts and whether the shared project context applies to
 
 Confirm the calendar and mailbox to use, time zone, and which events to process. Ask for one representative test event. Check whether the available integration can read the event details, Zoom link, and invitee list. For email, verify during the test that it can save a formatted reply draft against the original event in the intended mailbox. The BA or PM sends the email.
 
-## Step 3. Zoom
+## Step 3. Corrected transcript and Zoom attendance
 
-Confirm which connected Zoom account will be used and who typically hosts the meetings. Use the test event to check access to the specific recording, transcript, and available attendance data. Verify that the recording audio can be used to refine the transcript. If the calendar link can match more than one occurrence, ask the user to identify the exact test meeting.
+Confirm which connected Zoom account will be used and who typically hosts the meetings. Use the test event to check access to available attendance data and the corrected transcript saved by Improve Meeting Transcript. Confirm the private workspace shared by both jobs and verify that the transcript matches the test occurrence. If the calendar link can match more than one occurrence, ask the user to identify the exact test meeting.
 
 ## Step 4. Confluence
 
@@ -22,7 +22,7 @@ Ask for the Confluence site and the space or parent page link. Confirm where to 
 
 ## Step 5. Run a test and summarize
 
-Request a transcript, recording, or link if the test materials are missing. Offer to start with a draft-only test in chat. For a full test, use the standard review workflow and publish to the confirmed test destination only after the user explicitly approves the test notes. After successful publication, save an Outlook reply draft if the original event is available.
+Request the corrected transcript or its link if the test material is missing. Offer to start with a draft-only test in chat. For a full test, use the standard review workflow and publish to the confirmed test destination only after the user explicitly approves the test notes. After successful publication, save an Outlook reply draft if the original event is available.
 
 Summarize the selected setup mode, confirmed settings, tested capabilities, and remaining blockers in chat. Provide a copyable configuration summary for the user's approved workspace. Mark capabilities as verified only after a successful test.
 

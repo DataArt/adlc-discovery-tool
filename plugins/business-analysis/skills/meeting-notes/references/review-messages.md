@@ -67,11 +67,6 @@ In the examples below, **[Call]** stands for the full meeting title, date, start
 | When | Example message |
 | --- | --- |
 | Calendar access failed after three retries | I couldn’t access your Outlook calendar after three retries. Please check the calendar connection or access permissions. |
-| The Zoom call still cannot be processed after three retries | I checked Zoom three more times for **[Call]**. The call still appears to be in progress, so I couldn’t retrieve its materials. [Open Zoom meeting] |
-| No Zoom link in the calendar event | I couldn’t generate notes for **[Call]** because the Outlook event has no Zoom link. [Open Outlook event] |
-| Multiple possible Zoom links | I found multiple Zoom links for **[Call]**. Which link belongs to this call? [Open Outlook event] · [Zoom link 1] · [Zoom link 2] |
 | The same call was found again | The calendar check found **[Call]** again. Its draft notes are already awaiting your review. [Open Outlook event] |
-| Zoom material is missing or inaccessible after three retries | I found the recording for **[Call]**, but I still couldn’t access the transcript after three retries. [Open Zoom meeting] · [Open recording] |
-| Zoom material covers only part of the call | The Zoom transcript for **[Call]** covers only part of the call. Would you like me to draft notes from the available material or stop processing this call? [Open Zoom meeting] · [Open transcript] |
 | Confluence publication failed or could not be confirmed | I couldn’t confirm that the notes for **[Call]** were published. Confluence did not return a confirmation. Could you help verify the result or tell me how to proceed? [Open Confluence destination] |
 | Outlook could not create, link, or confirm the draft | I published the notes for **[Call]**, but Outlook did not confirm that the reply draft was saved. [Open published notes] · [Open Outlook event] |

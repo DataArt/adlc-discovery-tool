@@ -4,7 +4,7 @@ Turn evidence from a meeting into a draft that records what people decided, who 
 
 ## Zoom recording and transcript review
 
-Choose **Hourly Zoom meeting notes** for calls recorded in Zoom. The first hourly check at least 15 minutes after a call ends matches its Outlook invitation to the Zoom occurrence and checks the transcript against the recording. A single call covering multiple projects produces one topic-grouped draft. The BA or PM reviews it in chat. After approval, the plugin verifies the Confluence page, then saves an Outlook reply draft containing the approved notes for the original invitees. The reviewer sends it. Manual requests can also start from a meeting link or supplied material. [Zoom meeting procedure](references/zoom-meeting-notes.md)
+Choose **Hourly Zoom meeting notes** for calls recorded in Zoom. Starting with the first hourly check at least 30 minutes after a call ends, match its Outlook invitation to the Zoom occurrence and look up the corrected transcript saved by Improve Meeting Transcript. Draft notes once the transcript is available. Recheck pending transcripts on the next hourly run. A single call covering multiple projects produces one topic-grouped draft. The BA or PM reviews it in chat. After approval, the plugin verifies the Confluence page, then saves an Outlook reply draft containing the approved notes for the original invitees. The reviewer sends it. Manual requests can also start from a meeting link or supplied corrected transcript. [Zoom meeting procedure](references/zoom-meeting-notes.md)
 
 ## What good notes look like
 
@@ -44,5 +44,41 @@ sequenceDiagram
         R->>N: Approve publication
         N->>C: Check for an existing page, create if needed, verify
         N-->>R: Return verified link or outstanding issue
+    end
+```
+
+## Hourly Zoom sequence
+
+```mermaid
+sequenceDiagram
+    actor R as BA/PM
+    participant N as Generate Meeting Notes
+    participant O as Outlook Calendar and Mail
+    participant W as Corrected Transcript Workspace
+    participant C as Confluence
+
+    loop Every hour
+        N->>O: Check scoped Zoom meeting occurrences
+        O-->>N: Return meeting details and scheduled end times
+        opt At least 30 minutes after the meeting ended
+            N->>W: Find the corrected transcript for the same occurrence
+            alt Corrected transcript is available
+                W-->>N: Return the saved transcript
+                N-->>R: Deliver the draft and clarification questions in private chat
+            else Corrected transcript is pending
+                N->>N: Keep the occurrence pending for the next hourly check
+            end
+        end
+    end
+    opt BA/PM requests changes
+        R->>N: Provide edits or clarifications
+        N-->>R: Return revised notes for review
+    end
+    opt BA/PM approves the draft and destination
+        R->>N: Approve publication
+        N->>C: Publish and verify the approved notes
+        C-->>N: Return the verified page link
+        N->>O: Save an Outlook reply draft for the original invitees
+        N-->>R: Share the Confluence link and Outlook draft status
     end
 ```

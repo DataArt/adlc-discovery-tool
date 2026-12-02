@@ -1,0 +1,26 @@
+{
+  "id": "weekly-transcript-status",
+  "name": "Weekly Zoom transcript status",
+  "skill": "improve-meeting-transcript",
+  "trigger": {
+    "type": "schedule",
+    "rrule": "FREQ=WEEKLY;BYDAY=MO;BYHOUR=10;BYMINUTE=0",
+    "timezone": "Europe/Kyiv"
+  },
+  "execution": {
+    "environment": "cloud-preferred",
+    "session": "standalone",
+    "permissions": "read-only"
+  },
+  "context": {
+    "required": ["calendar", "workspace", "reviewer", "private-result-destination"]
+  },
+  "dependencies": {
+    "connectors": ["outlook-calendar"]
+  },
+  "output": {
+    "type": "report",
+    "notify": "always"
+  },
+  "prompt": "Use the Improve Meeting Transcript weekly reporting procedure to send the BA/PM the previous calendar week's Zoom meeting and transcript status table in the configured private result chat."
+}
